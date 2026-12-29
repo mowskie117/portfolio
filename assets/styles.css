@@ -85,5 +85,22 @@ footer .container{display:flex;justify-content:space-between;gap:18px;flex-wrap:
 .hero-media-wide .media {
     aspect-ratio: 16 / 9;
 }
+
+/* Project logos */
+.project-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.project-logo {
+    width: 110px;
+    max-width: 25%;
+    height: auto;
+    object-fit: contain;
+    flex: none;
+    opacity: 0.82;
+}
 .optional-cad-project:not(:has(.is-loaded)){display:none}
 @media(max-width:680px){.cad-grid{grid-template-columns:1fr;gap:25px}.cad-section{margin-top:32px}.cad-more{margin-top:36px}}
