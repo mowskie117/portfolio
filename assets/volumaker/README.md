@@ -1,13 +1,13 @@
 # Volumaker image uploads
 
-Upload PNG files directly to this folder using these exact filenames:
+Upload PNG files using these exact filenames:
 
-- `overview.png`: Overall design render or prototype overview (also the homepage thumbnail).
+- `logo.png`: Transparent Volumaker logo.
+- `overview.png`: Product visualization and homepage thumbnail.
 - `cad.png`: CAD model of the current assembly.
-- `prototype.png`: Photo of the incomplete physical prototype under construction.
-- `early-concepts.png`: Earlier piston or slanted-auger CAD concepts that did not reach physical prototyping.
-- `electronics.png`: Current wiring and electronics assembly progress.
+- `prototype.png`: Incomplete physical prototype.
+- `early-concepts.png`: Earlier piston or slanted-auger concepts.
+- `electronics.png`: Current wiring and electronics progress.
 
-Use a 16:10 landscape aspect ratio for all images.
-
-The physical prototype is currently under construction. These images document the design and assembly process rather than the results of a completed prototype.
+Use 16:9 for the overview banner, 16:10 for gallery images,
+and a transparent PNG for the logo.
