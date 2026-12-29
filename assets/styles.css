@@ -70,5 +70,15 @@ footer .container{display:flex;justify-content:space-between;gap:18px;flex-wrap:
 .profile-link{display:inline-block;margin-top:16px;font-weight:600}
 .profile-link[href=""]{display:none}
 .profile-link:not([href=""])+.profile-pending{display:none}
+
+/* Consistent 16:10 image frames across all portfolio pages */
+
+.media,
+.project-grid .media,
+.hero-media .media,
+.gallery .media,
+.cad-grid .media {
+    aspect-ratio: 16 / 10;
+}
 .optional-cad-project:not(:has(.is-loaded)){display:none}
 @media(max-width:680px){.cad-grid{grid-template-columns:1fr;gap:25px}.cad-section{margin-top:32px}.cad-more{margin-top:36px}}
