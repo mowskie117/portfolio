@@ -80,5 +80,10 @@ footer .container{display:flex;justify-content:space-between;gap:18px;flex-wrap:
 .cad-grid .media {
     aspect-ratio: 16 / 10;
 }
+
+/* Wide product visualization banner */
+.hero-media-wide .media {
+    aspect-ratio: 16 / 9;
+}
 .optional-cad-project:not(:has(.is-loaded)){display:none}
 @media(max-width:680px){.cad-grid{grid-template-columns:1fr;gap:25px}.cad-section{margin-top:32px}.cad-more{margin-top:36px}}
