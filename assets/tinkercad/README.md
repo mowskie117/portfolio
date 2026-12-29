@@ -11,10 +11,24 @@ Upload PNG files directly to this folder with these exact filenames:
 - `design-07.png`: M2 Bradley.
 - `design-08.png`: T-90M.
 
-Optional extra images (shown only after upload):
-- `super-alsace-detail.png`: close-up or alternate view.
-- `early-cad.png`: earlier CAD work for comparison.
+## Branding
 
-The eight primary images are the main gallery. Edit the display titles and alt text in tinkercad.html. Clicking an uploaded image opens the full-resolution image in a new tab. Use roughly 1,600–2,400 px wide images with a consistent landscape aspect ratio for optimal display; the images will fit without cropping.
+- `logo.png`: Transparent Tinkercad logo displayed beside the main gallery heading. It is hidden until uploaded.
 
-The full portfolio link is set to https://www.tinkercad.com/users/d2KbiTj4ICv.
+## Optional images
+
+- `super-alsace-detail.png`: Close-up or alternate view.
+- `early-cad.png`: Earlier CAD work for comparison.
+
+## Image recommendations
+
+- PNG format.
+- Approximately 1600–2400 pixels wide.
+- Consistent landscape aspect ratio.
+- Clicking an uploaded image opens the full-resolution image in a new tab.
+
+## Tinkercad profile
+
+Username: Lilliput Federation
+
+https://www.tinkercad.com/users/d2KbiTj4ICv
