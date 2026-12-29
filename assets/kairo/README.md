@@ -1,9 +1,13 @@
-# Image uploads
+# Kairo image uploads
 
-- `overview.png`: Best combined device/interface overview (also homepage thumbnail).
-- `device.png`: Device photo.
-- `interface.png`: Website or app screenshot.
-- `prototype.png`: Prototype or enclosure.
-- `system.png`: Architecture/process diagram or development image.
+Upload PNG files using these exact filenames:
 
-Upload images using these exact filenames. PNG format is expected.
+- `logo.png`: Transparent Kairo logo.
+- `overview.png`: Device and interface overview.
+- `device.png`: Beacon physical device.
+- `interface.png`: Website or application screenshot.
+- `prototype.png`: Prototype or enclosure development.
+- `system.png`: System architecture or development process.
+
+Use 16:10 for project images and a transparent PNG
+for the logo.
