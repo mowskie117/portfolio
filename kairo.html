@@ -1,9 +1,183 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A connected timer designed to translate a digital schedule into a simple physical interaction."><title>Kairo | Selected work</title><link rel="stylesheet" href="assets/styles.css"><script defer src="assets/images.js"></script></head>
-<body><header><div class="container header-inner"><a class="wordmark" href="index.html">Selected work</a><nav aria-label="Main navigation"><a href="index.html">Work</a><a href="tinkercad.html">Tinkercad</a><a href="volumaker.html">Volumaker</a><a href="kairo.html" aria-current="page">Kairo</a></nav></div></header>
-<main class="container"><a class="back" href="index.html">All projects</a><h1>Kairo</h1><p class="lede">A connected timer designed to translate a digital schedule into a simple physical interaction.</p>
-<div class="hero-media"><figure><div class="media"><img data-src="assets/kairo/overview.png" alt="Kairo — device and interface overview." hidden><div class="placeholder"><strong>Kairo overview</strong>Image to be added</div></div><figcaption>Kairo — device and interface overview.</figcaption></figure></div>
-<div class="detail-body"><div class="prose"><section><h2>The concept</h2><p>Kairo connects online scheduling with a physical timer. Its device, Beacon, uses visible feedback and a small set of controls so that users can respond to a timer away from a computer.</p></section><section><h2>Hardware and software</h2><p>I worked on integrating the embedded device with the web application and backend. The resulting system brings together timed events, device communication, and physical feedback.</p></section><section><h2>Design decisions</h2><p>The hardware needed to balance processing capability, connectivity, and cost. I selected an ESP32-based platform and iterated on the communication between the timer and its scheduling system.</p></section></div><aside><dl class="facts"><div><dt>Discipline</dt><dd>Embedded systems and software</dd></div><div><dt>Device</dt><dd>Beacon</dd></div><div><dt>Focus</dt><dd>Connected scheduling and physical interaction</dd></div></dl></aside></div>
-<section class="gallery-section"><h2>Project images</h2><div class="gallery"><figure><div class="media"><img data-src="assets/kairo/device.png" alt="Beacon physical device." hidden><div class="placeholder"><strong>Device</strong>Image to be added</div></div><figcaption>Beacon physical device.</figcaption></figure><figure><div class="media"><img data-src="assets/kairo/interface.png" alt="Scheduling interface." hidden><div class="placeholder"><strong>Interface</strong>Image to be added</div></div><figcaption>Scheduling interface.</figcaption></figure><figure><div class="media"><img data-src="assets/kairo/prototype.png" alt="Device prototype or enclosure development." hidden><div class="placeholder"><strong>Prototype</strong>Image to be added</div></div><figcaption>Device prototype or enclosure development.</figcaption></figure><figure><div class="media"><img data-src="assets/kairo/system.png" alt="System overview or development process." hidden><div class="placeholder"><strong>System</strong>Image to be added</div></div><figcaption>System overview or development process.</figcaption></figure></div></section>
-<nav class="project-nav" aria-label="Project navigation"><a href="volumaker.html">Volumaker</a><a href="index.html">All projects</a></nav></main>
-<footer><div class="container"><span>Design &amp; engineering portfolio</span><a href="index.html">All projects</a></div></footer></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A connected timer designed to translate a digital schedule into a simple physical interaction.">
+    <title>Kairo | Selected work</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/images.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">Selected work</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Work</a>
+                <a href="tinkercad.html">Tinkercad</a>
+                <a href="volumaker.html">Volumaker</a>
+                <a href="kairo.html" aria-current="page">Kairo</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <a class="back" href="index.html">All projects</a>
+
+        <h1>Kairo</h1>
+
+        <p class="lede">
+            A connected timer designed to translate a digital schedule
+            into a simple physical interaction.
+        </p>
+
+        <div class="hero-media">
+            <figure>
+                <div class="media">
+                    <img data-src="assets/kairo/overview.png"
+                         alt="Kairo — device and interface overview." hidden>
+                    <div class="placeholder">
+                        <strong>Kairo overview</strong>
+                        Image to be added
+                    </div>
+                </div>
+                <figcaption>Kairo — device and interface overview.</figcaption>
+            </figure>
+        </div>
+
+        <div class="detail-body">
+
+            <div class="prose">
+
+                <section>
+                    <h2>The concept</h2>
+                    <p>
+                        Kairo connects online scheduling with a physical
+                        timer. Its device, Beacon, uses visible feedback
+                        and a small set of controls so that users can
+                        respond to a timer away from a computer.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Hardware and software</h2>
+                    <p>
+                        <strong>Kairo</strong> is an AI scheduling platform
+                        that learns how long tasks actually take. A
+                        fine-tuned DistilBERT and custom regression pipeline
+                        predicts durations through an active learning loop.
+                        Supabase edge functions and Oracle Cloud power
+                        Google Calendar sync alongside an MCP server.
+                        Beacon, its CAD-designed ESP32 companion, runs
+                        custom firmware for buttons and WS2812B LEDs.
+                        I built nearly all software and hardware, bringing
+                        machine learning, cloud, and embedded systems into
+                        one ecosystem.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Design decisions</h2>
+                    <p>
+                        The hardware needed to balance processing capability,
+                        connectivity, and cost. I selected an ESP32-based
+                        platform and iterated on the communication between
+                        the timer and its scheduling system.
+                    </p>
+                </section>
+
+            </div>
+
+            <aside>
+                <dl class="facts">
+                    <div>
+                        <dt>Discipline</dt>
+                        <dd>Embedded systems and software</dd>
+                    </div>
+                    <div>
+                        <dt>Device</dt>
+                        <dd>Beacon</dd>
+                    </div>
+                    <div>
+                        <dt>Focus</dt>
+                        <dd>Connected scheduling and physical interaction</dd>
+                    </div>
+                </dl>
+            </aside>
+
+        </div>
+
+        <section class="gallery-section">
+            <h2>Project images</h2>
+
+            <div class="gallery">
+
+                <figure>
+                    <div class="media">
+                        <img data-src="assets/kairo/device.png"
+                             alt="Beacon physical device." hidden>
+                        <div class="placeholder">
+                            <strong>Device</strong>
+                            Image to be added
+                        </div>
+                    </div>
+                    <figcaption>Beacon physical device.</figcaption>
+                </figure>
+
+                <figure>
+                    <div class="media">
+                        <img data-src="assets/kairo/interface.png"
+                             alt="Scheduling interface." hidden>
+                        <div class="placeholder">
+                            <strong>Interface</strong>
+                            Image to be added
+                        </div>
+                    </div>
+                    <figcaption>Scheduling interface.</figcaption>
+                </figure>
+
+                <figure>
+                    <div class="media">
+                        <img data-src="assets/kairo/prototype.png"
+                             alt="Device prototype or enclosure development." hidden>
+                        <div class="placeholder">
+                            <strong>Prototype</strong>
+                            Image to be added
+                        </div>
+                    </div>
+                    <figcaption>Device prototype or enclosure development.</figcaption>
+                </figure>
+
+                <figure>
+                    <div class="media">
+                        <img data-src="assets/kairo/system.png"
+                             alt="System overview or development process." hidden>
+                        <div class="placeholder">
+                            <strong>System</strong>
+                            Image to be added
+                        </div>
+                    </div>
+                    <figcaption>System overview or development process.</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <nav class="project-nav" aria-label="Project navigation">
+            <a href="volumaker.html">Volumaker</a>
+            <a href="index.html">All projects</a>
+        </nav>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <span>Design &amp; engineering portfolio</span>
+            <a href="index.html">All projects</a>
+        </div>
+    </footer>
+
+</body>
+</html>
