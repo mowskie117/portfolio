@@ -1,31 +1,229 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="An ongoing exploration of digital form, composition, and original 3D design."><title>Tinkercad | Selected work</title><link rel="stylesheet" href="assets/styles.css"><script defer src="assets/images.js"></script></head>
-<body><header><div class="container header-inner"><a class="wordmark" href="index.html">Selected work</a><nav aria-label="Main navigation"><a href="index.html">Work</a><a href="tinkercad.html" aria-current="page">Tinkercad</a><a href="volumaker.html">Volumaker</a><a href="kairo.html">Kairo</a></nav></div></header>
-<main class="container cad-page">
-<a class="back" href="index.html">All projects</a>
-<h1>Tinkercad</h1>
-<p class="lede">A selection of my original 3D models, exploring form, composition, and intricate visual detail.</p>
-<section class="cad-section" aria-labelledby="designs-title">
-<div class="section-head"><h2 id="designs-title">Selected designs</h2></div>
-<div class="cad-grid">
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/super-alsace.png" alt="Super Alsace" hidden><div class="placeholder"><strong>Super Alsace</strong>super-alsace.png</div></a><figcaption><h3>Super Alsace</h3><p>Original conceptual ship model, emphasizing proportions, silhouette and detail.</p></figcaption></figure>
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/design-02.png" alt="HMS Rodney" hidden><div class="placeholder"><strong>HMS Rodney</strong>design-02.png</div></a><figcaption><h3>HMS Rodney</h3></figcaption></figure>
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/design-03.png" alt="FS Richelieu" hidden><div class="placeholder"><strong>FS Richelieu</strong>design-03.png</div></a><figcaption><h3>FS Richelieu</h3></figcaption></figure>
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/design-04.png" alt="JS Yamato Aegis" hidden><div class="placeholder"><strong>JS Yamato Aegis</strong>design-04.png</div></a><figcaption><h3>JS Yamato Aegis</h3></figcaption></figure>
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/design-05.png" alt="Bob Semple II" hidden><div class="placeholder"><strong>Bob Semple II</strong>design-05.png</div></a><figcaption><h3>Bob Semple II</h3></figcaption></figure>
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/design-06.png" alt="M1A2 SEP V3" hidden><div class="placeholder"><strong>M1A2 SEP V3</strong>design-06.png</div></a><figcaption><h3>M1A2 SEP V3</h3></figcaption></figure>
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/design-07.png" alt="M2 Bradley" hidden><div class="placeholder"><strong>M2 Bradley</strong>design-07.png</div></a><figcaption><h3>M2 Bradley</h3></figcaption></figure>
-<figure class="cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/design-08.png" alt="T-90M" hidden><div class="placeholder"><strong>T-90M</strong>design-08.png</div></a><figcaption><h3>T-90M</h3></figcaption></figure>
-</div></section>
-<section class="cad-section optional-cad-section" aria-labelledby="process-title" hidden>
-<div class="section-head"><h2 id="process-title">Detail and development</h2></div>
-<div class="cad-grid">
-<figure class="cad-project optional-cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/super-alsace-detail.png" alt="Super Alsace detail" hidden><div class="placeholder"><strong>Super Alsace detail</strong>super-alsace-detail.png</div></a><figcaption><h3>Super Alsace detail</h3><p>A closer look at the form and visual detailing.</p></figcaption></figure>
-<figure class="cad-project optional-cad-project"><a class="media render-link" data-full-image target="_blank" rel="noopener"><img data-src="assets/tinkercad/early-cad.png" alt="Early CAD work" hidden><div class="placeholder"><strong>Early CAD work</strong>early-cad.png</div></a><figcaption><h3>Early CAD work</h3><p>An earlier model for comparison with my more recent original work.</p></figcaption></figure>
-</div></section>
-<section class="cad-more"><h2>More work on Tinkercad</h2><p>These are selected designs from my wider modeling portfolio.</p>
-<a class="profile-link" href="https://www.tinkercad.com/users/d2KbiTj4ICv" target="_blank" rel="noopener">View full Tinkercad portfolio</a>
-</section>
-<nav class="project-nav" aria-label="Project navigation"><a href="index.html">All projects</a><a href="volumaker.html">Volumaker</a></nav>
-</main>
-<footer><div class="container"><span>Design &amp; engineering portfolio</span><a href="index.html">All projects</a></div></footer></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An ongoing exploration of digital form, composition, and original 3D design.">
+    <title>Tinkercad | Selected work</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/images.js"></script>
+
+    <style>
+        .cad-title-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .cad-brand-logo {
+            width: 110px;
+            max-width: 25%;
+            height: auto;
+            object-fit: contain;
+            flex: none;
+            opacity: 0.82;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">Selected work</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Work</a>
+                <a href="tinkercad.html" aria-current="page">Tinkercad</a>
+                <a href="volumaker.html">Volumaker</a>
+                <a href="kairo.html">Kairo</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container cad-page">
+
+        <a class="back" href="index.html">All projects</a>
+
+        <div class="cad-title-row">
+            <h1>Tinkercad</h1>
+            <img class="cad-brand-logo"
+                 src="assets/tinkercad/logo.png"
+                 alt="Tinkercad logo"
+                 width="110"
+                 onerror="this.style.display='none'">
+        </div>
+
+        <p class="lede">
+            A selection of my original 3D models, exploring form,
+            composition, and intricate visual detail.
+        </p>
+
+        <section class="cad-section" aria-labelledby="designs-title">
+            <div class="section-head">
+                <h2 id="designs-title">Selected designs</h2>
+            </div>
+
+            <div class="cad-grid">
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/super-alsace.png" alt="Super Alsace" hidden>
+                        <div class="placeholder">
+                            <strong>Super Alsace</strong>
+                            super-alsace.png
+                        </div>
+                    </a>
+                    <figcaption>
+                        <h3>Super Alsace</h3>
+                        <p>Original conceptual ship model, emphasizing proportions, silhouette and detail.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/design-02.png" alt="HMS Rodney" hidden>
+                        <div class="placeholder">
+                            <strong>HMS Rodney</strong>
+                            design-02.png
+                        </div>
+                    </a>
+                    <figcaption><h3>HMS Rodney</h3></figcaption>
+                </figure>
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/design-03.png" alt="FS Richelieu" hidden>
+                        <div class="placeholder">
+                            <strong>FS Richelieu</strong>
+                            design-03.png
+                        </div>
+                    </a>
+                    <figcaption><h3>FS Richelieu</h3></figcaption>
+                </figure>
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/design-04.png" alt="JS Yamato Aegis" hidden>
+                        <div class="placeholder">
+                            <strong>JS Yamato Aegis</strong>
+                            design-04.png
+                        </div>
+                    </a>
+                    <figcaption><h3>JS Yamato Aegis</h3></figcaption>
+                </figure>
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/design-05.png" alt="Bob Semple II" hidden>
+                        <div class="placeholder">
+                            <strong>Bob Semple II</strong>
+                            design-05.png
+                        </div>
+                    </a>
+                    <figcaption><h3>Bob Semple II</h3></figcaption>
+                </figure>
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/design-06.png" alt="M1A2 SEP V3" hidden>
+                        <div class="placeholder">
+                            <strong>M1A2 SEP V3</strong>
+                            design-06.png
+                        </div>
+                    </a>
+                    <figcaption><h3>M1A2 SEP V3</h3></figcaption>
+                </figure>
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/design-07.png" alt="M2 Bradley" hidden>
+                        <div class="placeholder">
+                            <strong>M2 Bradley</strong>
+                            design-07.png
+                        </div>
+                    </a>
+                    <figcaption><h3>M2 Bradley</h3></figcaption>
+                </figure>
+
+                <figure class="cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/design-08.png" alt="T-90M" hidden>
+                        <div class="placeholder">
+                            <strong>T-90M</strong>
+                            design-08.png
+                        </div>
+                    </a>
+                    <figcaption><h3>T-90M</h3></figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <section class="cad-section optional-cad-section"
+                 aria-labelledby="process-title" hidden>
+
+            <div class="section-head">
+                <h2 id="process-title">Detail and development</h2>
+            </div>
+
+            <div class="cad-grid">
+
+                <figure class="cad-project optional-cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/super-alsace-detail.png"
+                             alt="Super Alsace detail" hidden>
+                        <div class="placeholder">
+                            <strong>Super Alsace detail</strong>
+                            super-alsace-detail.png
+                        </div>
+                    </a>
+                    <figcaption>
+                        <h3>Super Alsace detail</h3>
+                        <p>A closer look at the form and visual detailing.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="cad-project optional-cad-project">
+                    <a class="media render-link" data-full-image target="_blank" rel="noopener">
+                        <img data-src="assets/tinkercad/early-cad.png"
+                             alt="Early CAD work" hidden>
+                        <div class="placeholder">
+                            <strong>Early CAD work</strong>
+                            early-cad.png
+                        </div>
+                    </a>
+                    <figcaption>
+                        <h3>Early CAD work</h3>
+                        <p>An earlier model for comparison with my more recent original work.</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <section class="cad-more">
+            <h2>More work on Tinkercad</h2>
+            <p>These are selected designs from my wider modeling portfolio.</p>
+            <a class="profile-link"
+               href="https://www.tinkercad.com/users/d2KbiTj4ICv"
+               target="_blank" rel="noopener">
+                View full Tinkercad portfolio
+            </a>
+        </section>
+
+        <nav class="project-nav" aria-label="Project navigation">
+            <a href="index.html">All projects</a>
+            <a href="volumaker.html">Volumaker</a>
+        </nav>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <span>Design &amp; engineering portfolio</span>
+            <a href="index.html">All projects</a>
+        </div>
+    </footer>
+
+</body>
+</html>
